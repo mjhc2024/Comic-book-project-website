@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Why Comics? – Reading Heroes</title>
+</head>
+<body>
+    <header>
+        <h1>Why Comics Work for Young Readers</h1>
+        <p>Comic books are more than “just pictures” – they are powerful reading tools.</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="why-comics.html">Why Comics?</a></li>
+            <li><a href="summer-reading.html">Summer Reading Challenge</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Comics Make Reading Less Scary</h2>
+            <p>
+                Many kids, especially after the COVID-19 pandemic, struggle with reading.
+                Comic books combine pictures, short sentences, and clear panels, which makes
+                stories easier to follow and less overwhelming than long blocks of text. :contentReference[oaicite:1]{index=1}
+            </p>
+            <p>
+                Educators have found that comics can help break down complex ideas and keep
+                students engaged, from elementary classrooms all the way to college. :contentReference[oaicite:2]{index=2}
+            </p>
+        </section>
+
+        <section>
+            <h2>How Comics Build Reading Skills</h2>
+            <p>Comics support many different reading skills at the same time:</p>
+            <ul>
+                <li>New vocabulary words in context.</li>
+                <li>Using pictures as clues to understand the story.</li>
+                <li>Reading left-to-right and following panel order.</li>
+                <li>Connecting dialogue, narration, and images.</li>
+            </ul>
+            <p>
+                Research has shown that comics can help readers interpret both visual and
+                written information, which is important for success in school and beyond. :contentReference[oaicite:3]{index=3}
+            </p>
+        </section>
+
+        <section>
+            <h2>Comics for All Kinds of Learners</h2>
+            <p>
+                Comic books have been used with many different groups: young children,
+                teens, adults, and even people with learning differences or disabilities.
+                In some studies, educational comics helped students better understand
+                science and health topics and remember them longer. :contentReference[oaicite:4]{index=4}
+            </p>
+            <p>
+                Comics can also help kids feel less alone. Reading about characters who
+                struggle, grow, and succeed can build confidence and create a sense of
+                community among readers. :contentReference[oaicite:5]{index=5}
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Reading Heroes – Comics for Better Reading</p>
+        <p><a href="index.html">Back to Home</a></p>
+    </footer>
+</body>
+</html>
